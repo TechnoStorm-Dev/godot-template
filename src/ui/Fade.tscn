@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://c3oo7oellyoa5"]
+
+[ext_resource type="Script" uid="uid://blv5len1fc365" path="res://src/ui/fade.gd" id="1_br5s5"]
+
+[node name="Fade" type="CanvasLayer" unique_id=1347049769]
+process_mode = 3
+physics_interpolation_mode = 2
+layer = 999
+follow_viewport_enabled = true
+script = ExtResource("1_br5s5")
+
+[node name="FadeColor" type="ColorRect" parent="." unique_id=1557709879]
+offset_right = 640.0
+offset_bottom = 360.0
+color = Color(0, 0, 0, 1)

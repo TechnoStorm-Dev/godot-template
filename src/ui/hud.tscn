@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://bdbuuj5d8ipmu"]
+
+[ext_resource type="Script" uid="uid://dhngs2wse0hpq" path="res://src/ui/hud.gd" id="1_4rn03"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_dxoup"]
+size = Vector2(640, 360)
+
+[sub_resource type="LabelSettings" id="LabelSettings_dxoup"]
+font_size = 12
+font_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_415ct"]
+font_size = 12
+font_color = Color(0, 0, 0, 1)
+
+[node name="Hud" type="CanvasLayer" unique_id=1265556580]
+process_mode = 3
+layer = 999
+follow_viewport_enabled = true
+script = ExtResource("1_4rn03")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=630051732]
+clip_children = 2
+centered = false
+
+[node name="TextureRect" type="TextureRect" parent="Sprite2D" unique_id=260637453]
+offset_right = 640.0
+offset_bottom = 360.0
+texture = SubResource("PlaceholderTexture2D_dxoup")
+stretch_mode = 1
+
+[node name="Time" type="Label" parent="." unique_id=673468529]
+offset_left = 27.0
+offset_top = 1.0
+offset_right = 80.0
+offset_bottom = 18.0
+text = "0"
+label_settings = SubResource("LabelSettings_dxoup")
+
+[node name="Shots" type="Label" parent="." unique_id=557076198]
+offset_left = 86.0
+offset_top = 1.0
+offset_right = 126.0
+offset_bottom = 18.0
+text = "0"
+label_settings = SubResource("LabelSettings_415ct")
