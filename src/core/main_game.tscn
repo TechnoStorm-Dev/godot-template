@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://clhrkynre0iy8"]
+
+[ext_resource type="Script" uid="uid://c1o6nyx1jmghw" path="res://src/core/main_game.gd" id="1_bsx2m"]
+[ext_resource type="Script" uid="uid://bywb3of2fl5oh" path="res://src/core/bgm.gd" id="2_bycoy"]
+[ext_resource type="Script" uid="uid://dlftghkjya663" path="res://src/core/debug_overlay.gd" id="3_rt44x"]
+
+[node name="MainGame" type="Node" unique_id=1936451221]
+script = ExtResource("1_bsx2m")
+
+[node name="SystemsLayer" type="CanvasLayer" parent="." unique_id=2080289419]
+
+[node name="Systems" type="Node" parent="SystemsLayer" unique_id=2022663599]
+
+[node name="WorldLayer" type="CanvasLayer" parent="." unique_id=644785316]
+
+[node name="World" type="Node2D" parent="WorldLayer" unique_id=107325531]
+
+[node name="LevelRoot" type="Node2D" parent="WorldLayer/World" unique_id=588319629]
+
+[node name="EntityRoot" type="Node2D" parent="WorldLayer/World" unique_id=1897692166]
+
+[node name="EffectRoot" type="Node2D" parent="WorldLayer/World" unique_id=1960038172]
+
+[node name="HudLayer" type="CanvasLayer" parent="." unique_id=1690480214]
+
+[node name="HudRoot" type="Control" parent="HudLayer" unique_id=484240508]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="HudLayer" type="CanvasLayer" parent="HudLayer/HudRoot" unique_id=1004384487]
+
+[node name="BGM" type="AudioStreamPlayer" parent="HudLayer/HudRoot" unique_id=1323177540]
+script = ExtResource("2_bycoy")
+
+[node name="PauseLayer" type="CanvasLayer" parent="." unique_id=1940459005]
+
+[node name="PauseRoot" type="Control" parent="PauseLayer" unique_id=1902458607]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TransitionLayer" type="CanvasLayer" parent="." unique_id=6460189]
+
+[node name="TransitionRoot" type="Control" parent="TransitionLayer" unique_id=57300166]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="DebugLayer" type="CanvasLayer" parent="." unique_id=2144625342]
+
+[node name="DebugRoot" type="Control" parent="DebugLayer" unique_id=791935248]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="DebugOverlay" type="Control" parent="DebugLayer/DebugRoot" unique_id=1069992550]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("3_rt44x")
