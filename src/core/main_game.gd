@@ -2,9 +2,8 @@ class_name MainGame
 
 extends Node
 
-const PLAYER_SCENE_UID  : String = "uid://c7hwlwm23ja87"
-const START_LEVEL_UID : String = "uid://c0pb0x3f44gvh" # test
-#const START_LEVEL_UID : String = "uid://ciqsraqcmaa37" # LEVEL_00
+const PLAYER_SCENE_UID  : String = ""
+const START_LEVEL_UID : String = "" # test
 const CAMERA_UID : String = ""
 
 var player : Player = null
@@ -57,7 +56,6 @@ func reset_level() -> void:
 
 
 func load_level(level_scene : String) -> void:
-  #await fade.fade_to_black(fadeTime)
   _deferred_load_level.call_deferred(level_scene)
   
 func clear_level() -> void:

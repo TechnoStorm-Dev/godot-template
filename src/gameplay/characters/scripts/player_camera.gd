@@ -12,8 +12,8 @@ func _physics_process(delta: float) -> void:
   
 func _follow_camera_target(delta: float) -> void:
   if not target:
-    return
-    
+	return
+	
   var target_camera_offest : Vector2 = CAMERA_LOOK_AHEAD_VALUE
   var target_global_pos : Vector2 = target.global_position + target_camera_offest
   target_global_pos += target.camera_look_direction * CAMERA_LOOK_AMOUNT

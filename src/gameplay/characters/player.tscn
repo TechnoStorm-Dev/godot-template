@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://b6lpkwpa1kg7g"]
+
+[ext_resource type="Script" uid="uid://4bbxkuoi0ywf" path="res://src/gameplay/characters/scripts/player_camera.gd" id="1_h1hlb"]
+[ext_resource type="Script" uid="uid://7longhtjgujk" path="res://src/gameplay/characters/scripts/player.gd" id="1_xms5r"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xms5r"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_eyf2k"]
+
+[node name="Player" type="RigidBody2D" unique_id=1795815824]
+script = ExtResource("1_xms5r")
+
+[node name="PlayerCamera" type="Camera2D" parent="." unique_id=658265751]
+script = ExtResource("1_h1hlb")
+metadata/_custom_type_script = "uid://4bbxkuoi0ywf"
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1284077068]
+sprite_frames = SubResource("SpriteFrames_xms5r")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=541534041]
+shape = SubResource("RectangleShape2D_eyf2k")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=723232847]
